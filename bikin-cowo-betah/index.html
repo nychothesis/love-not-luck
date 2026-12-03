@@ -54,6 +54,14 @@
     .faq-q { margin: 16px 0 4px; font-weight: 800; }
     .faq-a { margin: 0; line-height: 1.6; }
     .prog-img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 14px; }
+    .mods { display: grid; gap: 10px; margin: 14px 0; }
+    .mod { display: grid; grid-template-columns: 82px 1fr; gap: 12px; align-items: start; padding: 14px 14px 14px 10px; border: 1px solid rgba(224,200,143,.28); border-radius: 12px; background: linear-gradient(160deg, rgba(224,200,143,.10), rgba(224,200,143,.02)); }
+    .mod img { width: 82px; height: auto; }
+    .mod h3 { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.3; font-weight: 800; color: var(--text); }
+    .mod .val { margin: 0 0 6px; font-size: .84rem; font-weight: 800; color: var(--gold-soft); }
+    .mod .val s { opacity: .7; margin-right: 6px; }
+    .mod ul { margin: 0; padding-left: 17px; font-size: .9rem; line-height: 1.5; }
+    .tag { display: inline-block; margin: 0 0 6px; padding: 2px 8px; border-radius: 4px; background: var(--gold-soft); color: #240a0c; font-size: .7rem; font-weight: 800; letter-spacing: .08em; }
     .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 0; }
     .stat { padding: 12px; border: 1px solid rgba(224,200,143,.28); border-radius: 10px; text-align: center; font-size: .82rem; line-height: 1.4; }
     .stat b { display: block; font-size: 1.35rem; font-weight: 900; color: var(--gold-soft); }
@@ -87,29 +95,6 @@
     .lnl-poster .webinar-presenter-profile p { font-size: .68rem; line-height: 1.35; white-space: nowrap; }
     .lnl-poster .webinar-presenter-profile p span { display: block; opacity: .8; }
     .lnl-poster .webinar-presenter .badge { margin: 0; padding: 0; background: none; border-radius: 0; color: var(--gold-soft); font-family: "DM Serif Display", Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(1.6rem, 7.6vw, 2.5rem); line-height: 1.1; letter-spacing: 0; text-transform: none; white-space: nowrap; }
-    .mods-wrap { margin-bottom: 22px; }
-    .s-title { text-align: center; margin: 6px 0 16px; font-size: 1.45rem; font-weight: 900; letter-spacing: -.025em; line-height: 1.2; }
-    .mod { margin: 0 0 18px; padding: 24px 16px 20px; border: 1px solid rgba(224,200,143,.32); border-radius: 16px; background: linear-gradient(170deg, rgba(224,200,143,.10), rgba(224,200,143,.02)); text-align: center; }
-    .mod .s-no { margin: 0 0 14px; font-size: .72rem; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-soft); }
-    .mod .s-prob { margin: 0 0 14px; font-size: 1.12rem; font-weight: 800; line-height: 1.35; text-wrap: balance; }
-    .mod .s-prob span { display: block; margin-top: 6px; font-size: 2rem; line-height: 1.2; }
-    .mod .s-for { margin: 22px 0 0; font-size: 1.15rem; font-weight: 900; letter-spacing: .06em; }
-    .mod img { display: block; width: 168px; height: auto; margin: 8px auto 4px; }
-    .mod h3 { margin: 0 0 14px; font-size: 1.28rem; font-weight: 900; line-height: 1.25; letter-spacing: -.02em; color: var(--gold-soft); text-wrap: balance; }
-    .mod .s-bonus { display: inline-block; margin: -4px 0 14px; padding: 3px 10px; border-radius: 4px; background: var(--gold-soft); color: #240a0c; font-size: .74rem; font-weight: 800; }
-    .mod .ba { text-align: center; }
-    .mod .ba div { padding: 14px; font-size: 1.05rem; font-weight: 800; }
-    .s-steps .s-head { margin: 18px 0 10px; font-weight: 900; font-size: 1.02rem; }
-    .s-step { margin: 0 0 8px; padding: 11px 12px; border-radius: 10px; background: rgba(0,0,0,.22); line-height: 1.4; font-weight: 600; }
-    .s-step b { display: block; margin-bottom: 2px; font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-soft); }
-    .mod .s-value { margin: 16px 0 0; font-size: .95rem; }
-    .mod .s-value strong { display: block; font-size: 1.6rem; font-weight: 900; color: var(--gold-soft); }
-    .mod .s-value s, .vgrid s { opacity: .6; font-size: .75em; margin-right: 4px; }
-    .vgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 8px; justify-items: center; }
-    .vgrid .g { text-align: center; font-size: .8rem; font-weight: 800; line-height: 1.35; }
-    .vgrid img { display: block; width: 100%; max-width: 92px; height: auto; margin: 0 auto 2px; }
-    .vgrid .g:nth-child(7) { grid-column: 1 / span 1; }
-    .totalbar { margin: 16px 0 0; padding: 13px; border-radius: 8px; background: #0d0708; border: 1px solid rgba(224,200,143,.5); text-align: center; font-size: 1.12rem; font-weight: 900; }
     .skip-link { display: block; margin: 12px 0 0; text-align: center; font-size: .9rem; opacity: .8; }
   </style>
 </head>
@@ -205,6 +190,14 @@
       </ul>
     </section>
     <a class="btn-primary hero-jump" href="#harga">Amankan harga pre-order</a>
+    <section class="panel stack block" aria-labelledby="h-dulu" style="margin-bottom:22px;">
+      <h2 id="h-dulu">Bayangin kamu beberapa bulan dari sekarang.</h2>
+      <div class="ba"><div class="before"><small>DULU</small>Dia nutup diri.</div><div class="after"><small>SEKARANG</small>Dia berani cerita.</div></div>
+      <div class="ba"><div class="before"><small>DULU</small>Nebak-nebak terus.</div><div class="after"><small>SEKARANG</small>Paham isi kepalanya.</div></div>
+      <div class="ba"><div class="before"><small>DULU</small>Salah paham melulu.</div><div class="after"><small>SEKARANG</small>Ngobrol sehat dan nyambung.</div></div>
+      <div class="ba"><div class="before"><small>DULU</small>Hubungan makin jenuh.</div><div class="after"><small>SEKARANG</small>Makin lama makin solid.</div></div>
+      <p><small>Yang paling penting bukan cuma dia betah, tapi kamu ga kehilangan diri sendiri buat itu.</small></p>
+    </section>
     <section class="panel stack block" aria-labelledby="h-jujur" style="margin-bottom:22px;">
       <h2 id="h-jujur">Gw ga mau <span class="em">janji manis.</span></h2>
       <p>Ga ada yang bisa jamin dia pasti betah, termasuk gw.</p>
@@ -223,150 +216,43 @@
         <li>Kamu berharap ada cara yang pasti ngubah orang lain.</li>
       </ul>
     </section>
-    <section class="mods-wrap" aria-labelledby="harga">
-      <h2 id="harga" class="s-title">Semua yang kamu dapet</h2>
-      <article class="mod">
-        <p class="s-no">Modul I</p>
-        <p class="s-prob">Dia diem aja tiap ada masalah.<span aria-hidden="true">😫😭</span></p>
-        <p class="s-prob">Kamu nanya "kenapa?", jawabannya "gapapa".<span aria-hidden="true">😵🤕</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-1.webp" alt="Mockup modul Jadi Tempat Aman" width="246" height="349" loading="lazy">
-        <h3>Jadi Tempat Aman</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Dia nutup diri</div><div class="after"><small>SESUDAH</small>Dia berani cerita</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Cara dengerin tanpa ngehakimi</p>
-          <p class="s-step"><b>Step 2</b>Validasi yang bikin dia merasa aman</p>
-          <p class="s-step"><b>Step 3</b>Ngadepin tekanan nafkah bareng</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp700.000</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul II</p>
-        <p class="s-prob">Omongan dia sama sikapnya sering ga nyambung.<span aria-hidden="true">😩😤</span></p>
-        <p class="s-prob">Kamu capek nebak sebenernya dia butuh apa.<span aria-hidden="true">😰😓</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-2.webp" alt="Mockup modul Isi Kepala Cowo" width="246" height="349" loading="lazy">
-        <h3>Isi Kepala Cowo</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Nebak-nebak terus</div><div class="after"><small>SESUDAH</small>Paham isi kepalanya</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Struggle dan sisi gelap cowo</p>
-          <p class="s-step"><b>Step 2</b>Yang dia omongin vs yang dia butuhin</p>
-          <p class="s-step"><b>Step 3</b>Cara baca kebutuhan di balik sikapnya</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp700.000</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul III</p>
-        <p class="s-prob">Takut dia bosen, tapi bingung harus gimana.<span aria-hidden="true">😟</span></p>
-        <p class="s-prob">Mau ngomongin soal ini, rasanya canggung.<span aria-hidden="true">😳</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-3.webp" alt="Mockup modul Rahasia Seksualitas Cowo" width="246" height="349" loading="lazy">
-        <h3>Rahasia Seksualitas Cowo</h3>
-        <p class="s-bonus">BONUS: gratis di full program</p>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Bingung soal hasratnya</div><div class="after"><small>SESUDAH</small>Intim yang saling puas</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Sopan vs sexy di mata cowo</p>
-          <p class="s-step"><b>Step 2</b>Biar ga gampang bosen</p>
-          <p class="s-step"><b>Step 3</b>Cara ngomonginnya tanpa nyenggol ego</p>
-        </div>
-        <p class="s-value">Nilai <strong><s>Rp1.000.000</s> Rp0</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul IV</p>
-        <p class="s-prob">Niatnya perhatian, kedengerannya nyindir.<span aria-hidden="true">🥲😞</span></p>
-        <p class="s-prob">Obrolan kecil gampang jadi berantem.<span aria-hidden="true">😫😭</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-4.webp" alt="Mockup modul Komunikasi yang Bikin Betah" width="246" height="349" loading="lazy">
-        <h3>Komunikasi yang Bikin Betah</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Salah paham melulu</div><div class="after"><small>SESUDAH</small>Ngobrol sehat dan nyambung</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Formula komunikasi yang lebih sehat</p>
-          <p class="s-step"><b>Step 2</b>Regulasi emosi dan waktu yang tepat</p>
-          <p class="s-step"><b>Step 3</b>Yang nyelametin dan yang ngerusak pas berantem</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp700.000</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul V</p>
-        <p class="s-prob">Awalnya seru, lama-lama kerasa hambar.<span aria-hidden="true">😵🤕</span></p>
-        <p class="s-prob">Abis berantem, ganjelannya ga pernah beres.<span aria-hidden="true">😩😤</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-5.webp" alt="Mockup modul Bangun Hubungan Langgeng" width="246" height="349" loading="lazy">
-        <h3>Bangun Hubungan Langgeng</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Hubungan makin jenuh</div><div class="after"><small>SESUDAH</small>Makin lama makin solid</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Rekonsiliasi dari akarnya</p>
-          <p class="s-step"><b>Step 2</b>Small wins sehari-hari</p>
-          <p class="s-step"><b>Step 3</b>Hal kecil yang konsisten</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp600.000</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul VI</p>
-        <p class="s-prob">Udah ngasih perhatian, tapi dia kayak ga ngerasa.<span aria-hidden="true">😰😓</span></p>
-        <p class="s-prob">Katanya tinggal cocokin love language.<span aria-hidden="true">🤔</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-6.webp" alt="Mockup modul Mitos Love Language" width="246" height="349" loading="lazy">
-        <h3>Mitos Love Language</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Salah kaprah love language</div><div class="after"><small>SESUDAH</small>Dia ngerasa dicintai utuh</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Mitos soal love language</p>
-          <p class="s-step"><b>Step 2</b>Kenapa semua bentuk sayang dibutuhin</p>
-          <p class="s-step"><b>Step 3</b>Cara nerapinnya sehari-hari</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp400.000</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul VII</p>
-        <p class="s-prob">Ngerasa udah baik, tapi dia pelan-pelan mundur.<span aria-hidden="true">🥲😞</span></p>
-        <p class="s-prob">Kebiasaan kecil yang ga kamu sadari.<span aria-hidden="true">😫😭</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-7.webp" alt="Mockup modul "Red Flag" Cewe yang Sering Ga Disadari" width="246" height="349" loading="lazy">
-        <h3>"Red Flag" Cewe yang Sering Ga Disadari</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Ga sadar bikin dia mundur</div><div class="after"><small>SESUDAH</small>Sadar dan bisa benerin</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Kebiasaan niat baik yang bikin dia mundur</p>
-          <p class="s-step"><b>Step 2</b>Tanda dia mulai ngerasa ga dihargai</p>
-          <p class="s-step"><b>Step 3</b>Cara gantinya</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp400.000</strong></p>
-      </article>
-      <article class="mod">
-        <p class="s-no">Modul VIII</p>
-        <p class="s-prob">Terus berjuang, tapi cuma kamu yang usaha.<span aria-hidden="true">😵🤕</span></p>
-        <p class="s-prob">Bingung harus bertahan atau berhenti.<span aria-hidden="true">😩😤</span></p>
-        <p class="s-for">THIS IS FOR YOU</p>
-        <img src="img/modul-8.webp" alt="Mockup modul Cowo yang Ga Usah Diperjuangin" width="246" height="349" loading="lazy">
-        <h3>Cowo yang Ga Usah Diperjuangin</h3>
-        <div class="ba"><div class="before"><small>SEBELUM</small>Bertahan sambil bingung</div><div class="after"><small>SESUDAH</small>Tau kapan berhenti</div></div>
-        <div class="s-steps">
-          <p class="s-head">Yang akan kamu kuasai:</p>
-          <p class="s-step"><b>Step 1</b>Tanda cowo yang ga usah diperjuangin</p>
-          <p class="s-step"><b>Step 2</b>Beda bisa diperbaiki dan harus ditinggal</p>
-          <p class="s-step"><b>Step 3</b>Jagain diri kamu sendiri</p>
-        </div>
-        <p class="s-value">Nilai <strong>Rp500.000</strong></p>
-      </article>
-      <div class="panel stack recap-value">
-        <h3 class="s-title">Yang Akan Kamu Dapatkan</h3>
-        <div class="vgrid">
-        <div class="g"><img src="img/modul-1.webp" alt="Jadi Tempat Aman" width="246" height="349" loading="lazy"><span>Rp700.000</span></div>
-        <div class="g"><img src="img/modul-2.webp" alt="Isi Kepala Cowo" width="246" height="349" loading="lazy"><span>Rp700.000</span></div>
-        <div class="g"><img src="img/modul-3.webp" alt="Rahasia Seksualitas Cowo" width="246" height="349" loading="lazy"><span><s>Rp1.000.000</s> Rp0</span></div>
-        <div class="g"><img src="img/modul-4.webp" alt="Komunikasi yang Bikin Betah" width="246" height="349" loading="lazy"><span>Rp700.000</span></div>
-        <div class="g"><img src="img/modul-5.webp" alt="Bangun Hubungan Langgeng" width="246" height="349" loading="lazy"><span>Rp600.000</span></div>
-        <div class="g"><img src="img/modul-6.webp" alt="Mitos Love Language" width="246" height="349" loading="lazy"><span>Rp400.000</span></div>
-        <div class="g"><img src="img/modul-7.webp" alt=""Red Flag" Cewe yang Sering Ga Disadari" width="246" height="349" loading="lazy"><span>Rp400.000</span></div>
-        <div class="g"><img src="img/modul-8.webp" alt="Cowo yang Ga Usah Diperjuangin" width="246" height="349" loading="lazy"><span>Rp500.000</span></div>
-        </div>
-        <p class="totalbar">Total Value = Rp5.000.000</p>
+    <section class="panel stack block" aria-labelledby="harga" style="margin-bottom:22px;">
+      <h2 id="harga">Semua yang kamu dapet</h2>
+      <p>8 modul, dengan nilai tiap modul:</p>
+      <div class="mods">
+        <article class="mod">
+          <img src="img/modul-1.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>I. Jadi Tempat Aman</h3><p class="val">Nilai Rp700.000</p><ul><li>Cara dengerin tanpa ngehakimi</li><li>Validasi yang bikin dia merasa aman</li><li>Ngadepin tekanan nafkah bareng</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-2.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>II. Isi Kepala Cowo</h3><p class="val">Nilai Rp700.000</p><ul><li>Struggle dan sisi gelap cowo</li><li>Yang dia omongin vs yang dia butuhin</li><li>Cara baca kebutuhan di balik sikapnya</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-3.webp" alt="" width="246" height="350" loading="lazy">
+          <div><span class="tag">GRATIS DI FULL PROGRAM</span><h3>III. Rahasia Seksualitas Cowo</h3><p class="val"><s>Rp1.000.000</s>Rp0</p><ul><li>Sopan vs sexy di mata cowo</li><li>Biar ga gampang bosen</li><li>Cara ngomonginnya tanpa nyenggol ego</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-4.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>IV. Komunikasi yang Bikin Betah</h3><p class="val">Nilai Rp700.000</p><ul><li>Formula komunikasi yang lebih sehat</li><li>Regulasi emosi dan waktu yang tepat</li><li>Yang nyelametin dan ngerusak pas berantem</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-5.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>V. Bangun Hubungan Langgeng</h3><p class="val">Nilai Rp600.000</p><ul><li>Rekonsiliasi dari akarnya</li><li>Small wins sehari-hari</li><li>Hal kecil yang konsisten</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-6.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>VI. Mitos Love Language</h3><p class="val">Nilai Rp400.000</p><ul><li>Mitos soal love language</li><li>Kenapa semua bentuk sayang dibutuhin</li><li>Cara nerapinnya sehari-hari</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-7.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>VII. "Red Flag" Cewe yang Sering Ga Disadari</h3><p class="val">Nilai Rp400.000</p><ul><li>Kebiasaan niat baik yang bikin dia mundur</li><li>Tanda dia mulai ngerasa ga dihargai</li><li>Cara gantinya</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-8.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>VIII. Cowo yang Ga Usah Diperjuangin</h3><p class="val">Nilai Rp500.000</p><ul><li>Tanda cowo yang ga usah diperjuangin</li><li>Beda bisa diperbaiki dan harus ditinggal</li><li>Jagain diri kamu sendiri</li></ul></div>
+        </article>
+      </div>
       <div class="pricebox">
         <p class="was-label">Total nilai</p>
         <p class="was-total"><s>Rp5.000.000</s></p>
@@ -375,7 +261,6 @@
         <p class="small">Sekali bayar, belum termasuk biaya transaksi.<br><strong>Semua modul rilis 31 Januari 2027.</strong><br>Akses kelas dikirim ke email setelah bayar.</p>
       </div>
       <a class="btn-primary hero-jump" href="https://nychothesis.orderhero.id/form/bikin-cowo-betah">Pre-order sekarang</a>
-      </div>
     </section>
     <section class="panel stack block" aria-labelledby="h-last" style="margin-bottom:22px;">
       <h2 id="h-last">Kamu punya dua pilihan sekarang.</h2>
