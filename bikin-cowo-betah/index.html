@@ -4,21 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
-  <title>Cowo Betah Banget | Love, Not Luck</title>
-  <link rel="preload" as="image" href="../webinar/img/cover-produk2-lounge.png">
+  <title>Cara Bikin Cowo Betah Banget | Love, Not Luck</title>
+  <meta name="description" content="Tanpa tarik ulur, tanpa kehilangan diri sendiri, dengan ngerti apa yang dia benar-benar butuh.">
+  <link rel="preload" as="image" href="img/hero.webp">
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-900.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-400.woff2" crossorigin>
   <link rel="stylesheet" href="../assets/fonts.css">
   <link rel="stylesheet" href="../funnel.css?v=20261006c">
   <link rel="stylesheet" href="../theme-maroon.css?v=20261006c">
   <link rel="stylesheet" href="../cewe-mokondo/mini-ebook.css?v=20261015e">
-  <!-- .ph = placeholder yang belum diputusin Nicho (judul, tanggal, jam,
-       platform, poin materi). Hapus class-nya kalau isinya udah final. -->
   <link rel="stylesheet" href="../assets/webinar-presenter.css?v=2">
   <style>
     .hero-top { position: relative; margin: -30px -28px 18px; }
-    .hero-photo { position: relative; height: 480px; overflow: hidden; mask-image: linear-gradient(transparent 30px, #000 60px, #000 76%, transparent); }
-    .hero-photo .img { position: absolute; inset: 30px 0 0; background: #190609 url(../webinar/img/cover-produk2-lounge.png) center 30% / cover no-repeat; mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
+    .hero-photo { position: relative; height: 480px; overflow: hidden; mask-image: linear-gradient(transparent 26px, #000 52px, #000 78%, transparent); }
+    .hero-photo .img { position: absolute; inset: 30px 0 0; background: #190609 url(img/hero.webp) center 30% / cover no-repeat; mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
     .hero-photo .tint { display: none; }
     .lnl-poster .badge { display: inline-block; margin: -40px 0 14px; position: relative; z-index: 1; padding: 7px 12px; border-radius: 4px; background: var(--gold-soft); color: #2a0b0c; font-size: .78rem; font-weight: 800; letter-spacing: .2em; }
     /* Heading = lockup core offer (pre-order/labirin.css), tanpa nama LOVE, NOT LUCK. */
@@ -30,12 +29,10 @@
     .lnl-poster .lockup-long .lockup-tail .hl { display: inline-block; white-space: nowrap; background: var(--wine-text); color: #240a0c; font-weight: 700; padding: 2px 8px; margin: 6px 0 0; border-radius: 4px; }
     @media (max-width: 600px) {
       .hero-top { margin: -22px -22px 16px; }
-      .hero-photo { height: clamp(350px, 106vw, 410px); }
+      .hero-photo { height: clamp(290px, 86vw, 400px); }
       .hero-photo .img { background-size: 100% auto; background-position: center top; }
     }
 
-    .ph { background: rgba(212,175,55,.18); outline: 1px dashed rgba(212,175,55,.7); border-radius: 4px; padding: 0 4px; }
-    .draft-note { margin: 0 0 16px; padding: 10px 14px; border: 1px dashed rgba(224,200,143,.7); border-radius: 10px; color: var(--gold-soft); font-size: .82rem; font-weight: 700; line-height: 1.4; }
     .hero-jump { display: block; width: 100%; margin: 14px 0 26px; text-align: center; color: #121110; border: 0; }
     .webinar-intro { margin: 0 0 24px; }
     .webinar-intro p { margin: 0; color: var(--text); line-height: 1.65; }
@@ -56,10 +53,46 @@
     .tier { margin: 8px 0; padding: 12px 14px; border: 1px solid rgba(224,200,143,.4); border-radius: 10px; font-weight: 700; }
     .faq-q { margin: 16px 0 4px; font-weight: 800; }
     .faq-a { margin: 0; line-height: 1.6; }
+    .prog-img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 14px; }
+    .mods { display: grid; gap: 10px; margin: 14px 0; }
+    .mod { display: grid; grid-template-columns: 82px 1fr; gap: 12px; align-items: start; padding: 14px 14px 14px 10px; border: 1px solid rgba(224,200,143,.28); border-radius: 12px; background: linear-gradient(160deg, rgba(224,200,143,.10), rgba(224,200,143,.02)); }
+    .mod img { width: 82px; height: auto; }
+    .mod h3 { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.3; font-weight: 800; color: var(--text); }
+    .mod .val { margin: 0 0 6px; font-size: .84rem; font-weight: 800; color: var(--gold-soft); }
+    .mod .val s { opacity: .7; margin-right: 6px; }
+    .mod ul { margin: 0; padding-left: 17px; font-size: .9rem; line-height: 1.5; }
+    .tag { display: inline-block; margin: 0 0 6px; padding: 2px 8px; border-radius: 4px; background: var(--gold-soft); color: #240a0c; font-size: .7rem; font-weight: 800; letter-spacing: .08em; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 0; }
+    .stat { padding: 12px; border: 1px solid rgba(224,200,143,.28); border-radius: 10px; text-align: center; font-size: .82rem; line-height: 1.4; }
+    .stat b { display: block; font-size: 1.35rem; font-weight: 900; color: var(--gold-soft); }
+    .pricebox { margin: 14px 0 4px; padding: 18px 14px; border: 1px solid var(--gold-soft); border-radius: 14px; text-align: center; }
+    .pricebox .was-total { margin: 0; font-size: .95rem; opacity: .8; }
+    .pricebox .now { margin: 4px 0; font-size: 2.3rem; font-weight: 900; letter-spacing: -.03em; color: var(--gold-soft); }
+    .pricebox .small { margin: 0; font-size: .84rem; line-height: 1.5; opacity: .85; }
+    .topbar { position: relative; z-index: 2; text-align: center; line-height: 1.5; }
+    .oto-bar { padding: 20px 20px 22px; background: #781d2d; border-bottom: 1px solid #a54355; color: #fff8f3; }
+    .oto-bar p { max-width: 680px; margin: 0 auto 6px; font-size: .95rem; font-weight: 600; }
+    .oto-bar strong { display: block; max-width: 680px; margin: 0 auto; font-size: clamp(1.25rem, 5.4vw, 1.8rem); line-height: 1.25; font-weight: 900; letter-spacing: -.025em; text-wrap: balance; }
+    .ba { margin: 0 0 12px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,.1); }
+    .ba div { padding: 11px 14px; line-height: 1.45; font-weight: 600; }
+    .ba small { display: block; font-size: .7rem; font-weight: 900; letter-spacing: .14em; margin-bottom: 2px; }
+    .ba .before { background: rgba(229,72,77,.18); }
+    .ba .before small { color: #ff9a9d; }
+    .ba .after { background: rgba(64,190,110,.18); }
+    .ba .after small { color: #8be3a8; }
+    .yes-list { list-style: none; margin: 12px 0 16px; padding: 0; display: grid; gap: 8px; }
+    .yes-list li { position: relative; padding: 13px 14px 13px 50px; border: 1px solid rgba(64,190,110,.4); border-radius: 10px; background: linear-gradient(90deg, rgba(64,190,110,.16), rgba(64,190,110,.04)); font-weight: 600; line-height: 1.45; }
+    .yes-list li::before { content: "\2713"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: rgba(64,190,110,.26); color: #8be3a8; font-size: .8rem; font-weight: 900; }
+    .quote { margin: 12px 0; padding: 14px 16px; border-left: 3px solid #e5484d; border-radius: 0 12px 12px 0; background: rgba(229,72,77,.1); line-height: 1.55; font-weight: 600; }
     .skip-link { display: block; margin: 12px 0 0; text-align: center; font-size: .9rem; opacity: .8; }
   </style>
 </head>
 <body>
+  <aside class="topbar oto-bar" aria-label="Bonus">
+    <p>Baca sampai habis untuk dapetin</p>
+    <strong>1 MODUL GRATIS PROGRAMNYA!</strong>
+  </aside>
+
   <div class="aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i></div>
   <main class="wrap">
     <div class="brand">
@@ -67,7 +100,6 @@
       <div class="brand-name">NYCHO<span>THESIS</span></div>
     </div>
 
-    <div class="draft-note">DRAFT PRODUK 2, belum final. Kotak emas putus-putus = placeholder yang masih nunggu keputusan. Harga dan diskon belum final.</div>
     <section class="lnl-poster ebook-poster" aria-labelledby="hero-title">
       <div class="hero-top">
       <div class="hero-photo">
@@ -98,97 +130,147 @@
     <section class="panel stack block" aria-labelledby="h-reframe" style="margin-bottom:22px;">
       <h2 id="h-reframe">Betah itu bukan soal trik. Ada 3 hal yang jarang dibahas.</h2>
       <ul class="list">
-        <li><strong>1. Cowo punya struggle yang jarang diceritain, bahkan ke dirinya sendiri.</strong><br>Banyak cowo dibilang "harus selalu kuat" dan "harus bisa provide", jadi mereka mikir harus man up dan diem. Misal, dia tertarik sama kamu tapi mundur diem-diem karena ngerasa dirinya belum cukup.</li>
-        <li><strong>2. Yang cowo bilang dia mau beda sama yang beneran dia butuhin.</strong><br>Kalo kamu cuma ngikutin yang dia ucapin, kamu bisa ngasih banyak tapi tetep meleset.</li>
-        <li><strong>3. Betah itu hasil dari rasa nyaman secara emosional.</strong><br>Bukan dark psychology, bukan tarik-ulur, tapi empati yang beneran. <span class="ph">[bagian keintiman dan seksual: nunggu keputusan Nicho soal wording publik]</span></li>
+        <li><strong>1. Cowo punya struggle yang jarang diceritain.</strong><br>Banyak cowo diajarin harus selalu kuat dan bisa nafkahin. Misal, dia tertarik sama kamu tapi mundur diem-diem karena ngerasa belum cukup.</li>
+        <li><strong>2. Yang dia bilang dia mau bisa beda sama yang dia butuhin.</strong><br>Kalau kamu cuma ngikutin ucapannya, kamu bisa ngasih banyak tapi tetap meleset.</li>
+        <li><strong>3. Niat baik belum tentu sampai.</strong><br>Misal, kamu bilang "pulang malem lagi ya" karena kangen, yang dia denger sindiran.</li>
       </ul>
-      <p>Kabar baiknya: ini bisa dipelajarin. Dan itu yang gw susun di produk ini.</p>
+      <p>Kabar baiknya: ini bisa dipelajarin.</p>
     </section>
     <a class="btn-primary hero-jump" href="#harga">Amankan harga pre-order</a>
-    <section class="panel stack block" aria-labelledby="h-offer" style="margin-bottom:22px;">
-      <h2 id="h-offer">Kenalin: <span class="ph">[nama produk 2 belum diputusin]</span></h2>
-      <p>Program buat cewe yang mau bikin cowo <strong>betah sama dia</strong> dengan cara yang sehat, tanpa jadi orang lain, tanpa trik, dan tanpa tarik-ulur.</p>
-      <p><strong>Yang bikin beda:</strong></p>
-      <ul class="list">
-        <li><strong>Isi kepala cowo, dari cowo, tanpa filter.</strong> Struggle yang jarang mereka ceritain.</li>
-        <li><strong>Yang dia butuhin, bukan cuma yang dia bilang.</strong> Biar usaha kamu kena sasaran.</li>
-        <li><strong>Empati yang beneran, bukan manipulasi.</strong> Ini bukan buat kamu yang nyari trik.</li>
+    <section class="panel stack block" aria-labelledby="h-quo" style="margin-bottom:22px;">
+      <h2 id="h-quo">Banyak konten dating <span class="em">cuma satu sisi.</span></h2>
+      <p>Sibuk nyari siapa yang salah: kamu yang kurang usaha, atau dia yang toxic.</p>
+      <p class="quote">Belajar relasi sehat dari orang yang lukanya belum sembuh? Ego kenyang dan tervalidasi, hubungan makin jauh.</p>
+      <p><strong>Di sini kamu belajar bikin dia betah, tanpa harus:</strong></p>
+      <ul class="pain-list">
+        <li>Pura-pura cuek biar dikejar</li>
+        <li>Ngalah dan nurut terus biar dia betah</li>
+        <li>Jadi orang lain supaya dia suka</li>
       </ul>
+    </section>
+    <section class="panel stack block" aria-labelledby="h-offer" style="margin-bottom:22px;">
+      <h2 id="h-offer">Kenalin: <span class="em">Love, Not Luck</span></h2>
+      <img class="prog-img" src="img/program.webp" alt="Delapan modul program Love, Not Luck" width="1200" height="675" loading="lazy">
+      <p>Program buat cewe yang mau bikin cowo <strong>betah sama dia</strong> dengan cara yang sehat: tanpa jadi orang lain, tanpa trik, dan tanpa tarik ulur.</p>
+      <h3>Yang bikin beda:</h3>
+      <ul class="list">
+        <li><strong>Dari sisi cowo.</strong> Termasuk struggle yang jarang mereka ceritain.</li>
+        <li><strong>Yang dia butuhin, bukan cuma yang dia bilang.</strong> Biar usaha kamu kena sasaran.</li>
+        <li><strong>Bukan trik.</strong> Isinya cara ngerti dan berkomunikasi yang sehat.</li>
+      </ul>
+    </section>
+    <section class="panel stack block" aria-labelledby="h-gw" style="margin-bottom:22px;">
+      <h2 id="h-gw">Siapa gw?</h2>
+      <p><strong>Gw cowo,</strong> dan gw mau jelasin dari sisi cowo. Isinya pengalaman dan pengamatan gw, dilengkapi <strong class="em">evolusi, psikologi, kultur, dan filosofi</strong>.</p>
+      <div class="stats">
+        <div class="stat"><b>40.000+</b>followers di IG, TikTok, YouTube</div>
+        <div class="stat"><b>9.000.000+</b>views di IG, TikTok, YouTube</div>
+      </div>
     </section>
     <section class="panel stack block" aria-labelledby="h-bisa" style="margin-bottom:22px;">
-      <h2 id="h-bisa">Setelah program ini, kamu bakal bisa:</h2>
+      <h2 id="h-bisa">Setelah program ini, kamu dilatih buat:</h2>
       <ul class="list">
-        <li>Ngerti struggle dan tekanan yang jarang cowo ceritain</li>
-        <li>Bedain yang dia bilang dia mau, sama yang beneran dia butuhin</li>
-        <li>Bikin dia nyaman secara emosional tanpa kamu harus jadi orang lain</li>
-        <li>Jaga daya tarik jangka panjang tanpa trik</li>
-        <li><span class="ph">[topik keintiman dan seksual: wording publik dan batasannya, nunggu Nicho]</span></li>
-        <li>Workbook latihan dan refleksi</li>
+        <li>Jadi tempat dia berani cerita</li>
+        <li>Paham isi kepalanya, ga cuma nebak</li>
+        <li>Ngobrolin keintiman tanpa canggung</li>
+        <li>Bikin niat baik kamu sampai ke dia</li>
+        <li>Ngerawat hubungan pelan-pelan, dari hal kecil</li>
+        <li>Tau kapan harus berhenti berjuang</li>
       </ul>
-      <p><strong>Jadwal rilis:</strong> <span class="ph">[tanggal produk 2 belum ada]</span> <span class="ph">[format: ___]</span></p>
     </section>
+    <a class="btn-primary hero-jump" href="#harga">Amankan harga pre-order</a>
     <section class="panel stack block" aria-labelledby="h-dulu" style="margin-bottom:22px;">
       <h2 id="h-dulu">Bayangin kamu beberapa bulan dari sekarang.</h2>
-      <div class="dulu"><b>Dulu:</b> kamu ngasih banyak tapi dia tetap kayak setengah hati. <span class="ph">[draft]</span><br><b>Sekarang: kamu tau apa yang beneran dia butuhin, jadi usahamu kena sasaran.</b></div>
-      <div class="dulu"><b>Dulu:</b> kamu ngerasa harus jadi orang lain biar dia tetap tertarik. <span class="ph">[draft]</span><br><b>Sekarang: dia betah sama kamu yang apa adanya, karena kamu ngerti caranya bikin dia nyaman.</b></div>
-      <div class="dulu"><b>Dulu:</b> kamu was-was tiap dia main HP atau ketemu cewe lain. <span class="ph">[draft]</span><br><b>Sekarang: kamu fokus ke hal yang bisa kamu kendaliin: kualitas hubungan kalian.</b></div>
-      <p>Gw ga bisa janji dia ga bakal lirik cewe lain, karena itu pilihan dia. Yang bisa gw janjiin: kamu bakal tau cara bikin dia nyaman dan betah sama kamu. <span class="ph">[wording janji: samain sama judul hero]</span></p>
+      <div class="ba"><div class="before"><small>DULU</small>Dia nutup diri.</div><div class="after"><small>SEKARANG</small>Dia berani cerita.</div></div>
+      <div class="ba"><div class="before"><small>DULU</small>Nebak-nebak terus.</div><div class="after"><small>SEKARANG</small>Paham isi kepalanya.</div></div>
+      <div class="ba"><div class="before"><small>DULU</small>Salah paham melulu.</div><div class="after"><small>SEKARANG</small>Ngobrol sehat dan nyambung.</div></div>
+      <div class="ba"><div class="before"><small>DULU</small>Hubungan makin jenuh.</div><div class="after"><small>SEKARANG</small>Makin lama makin solid.</div></div>
+      <p><small>Yang paling penting bukan cuma dia betah, tapi kamu ga kehilangan diri sendiri buat itu.</small></p>
     </section>
-    <section class="panel stack block" aria-labelledby="h-kasus" style="margin-bottom:22px;">
-      <h2 id="h-kasus">Belajar dari kasus nyata</h2>
-      <p><span class="ph">[Studi kasus 1: kandidat dari konten, mis. Cleopatra atau Marilyn Monroe. Pola yang kelihatan dan pelajarannya. WAJIB dicek ke sumber, jangan nulis kutipan yang ga ada sumbernya.]</span></p>
-      <p><span class="ph">[Studi kasus 2]</span></p>
-      <p><small>Ini studi kasus, bukan testimoni. Testimoni asli dari pembeli baru ditaruh di sini kalo udah ada dan orangnya kasih izin.</small></p>
+    <section class="panel stack block" aria-labelledby="h-jujur" style="margin-bottom:22px;">
+      <h2 id="h-jujur">Gw ga mau <span class="em">janji manis.</span></h2>
+      <p>Ga ada yang bisa jamin dia pasti betah, termasuk gw.</p>
+      <p>Yang gw kasih: cara ngerti dia dan ngobrol yang lebih sehat. Kamu yang latih, dan dia tetap punya pilihan sendiri.</p>
     </section>
     <section class="panel stack block" aria-labelledby="h-untuk" style="margin-bottom:22px;">
-      <h2 id="h-untuk">Produk ini buat kamu, kalo:</h2>
-      <ul class="list">
-        <li>Kamu lagi deket sama cowo yang kamu suka dan pengen dia betah sama kamu.</li>
+      <h2 id="h-untuk">Produk ini buat kamu, kalau:</h2>
+      <ul class="yes-list">
+        <li>Kamu lagi PDKT atau deket sama cowo dan pengen dia betah.</li>
+        <li>Cowo kamu mulai dingin, atau hubungannya muter-muter terus.</li>
         <li>Kamu siap ngerti cowo dari sudut pandang cowo, bukan dari asumsi.</li>
-        <li>Kamu mau dia betah karena kamu bikin dia nyaman, bukan karena kamu ngontrol dia.</li>
       </ul>
-      <h3>Mending jangan beli kalo:</h3>
-      <ul class="list">
-        <li>Kamu nyari trik untuk manipulasi cowo, yang mungkin bisa works, tapi cepet atau lambat bakal jadi "bom waktu" aja.</li>
-        <li>Kamu belum siap denger hal yang "agak nusuk", tapi justru baik buat kamu.</li>
+      <h3>Mending jangan beli kalau:</h3>
+      <ul class="pain-list">
+        <li>Kamu nyari trik buat manipulasi cowo. Mungkin bisa jalan sebentar, tapi jadi bom waktu.</li>
+        <li>Kamu berharap ada cara yang pasti ngubah orang lain.</li>
       </ul>
     </section>
     <section class="panel stack block" aria-labelledby="harga" style="margin-bottom:22px;">
-      <h2 id="harga">Yang kamu dapet hari ini</h2>
-      <ul class="list">
-        <li>Struggle dan isi kepala cowo, tanpa filter &middot; <span class="ph">[HARGA: ___] [FORMAT: ___]</span></li>
-        <li>Yang dia butuhin vs yang dia bilang &middot; <span class="ph">[HARGA: ___] [FORMAT: ___]</span></li>
-        <li>Bikin dia nyaman secara emosional &middot; <span class="ph">[HARGA: ___] [FORMAT: ___]</span></li>
-        <li>Jaga daya tarik jangka panjang &middot; <span class="ph">[HARGA: ___] [FORMAT: ___]</span></li>
-        <li>Workbook latihan dan refleksi &middot; <span class="ph">[HARGA: ___] [FORMAT: ___]</span></li>
-      </ul>
-      <p class="price-line">Total nilai: <span class="ph">[TOTAL dihitung dari harga per item]</span></p>
-      <p class="price-line">Harga normal: <span class="ph">[harga normal produk 2]</span></p>
-      <p class="price-line"><strong>Harga peserta webinar (kuota terbatas):</strong></p>
-      <div class="tier">Tier 1, <span class="ph">[5] slot</span>: diskon <span class="ph">Rp[___]</span></div>
-      <div class="tier">Tier 2, <span class="ph">[10] slot</span>: diskon <span class="ph">Rp[___]</span></div>
-      <div class="tier">Tier 3, <span class="ph">[20] slot</span>: diskon <span class="ph">Rp[___]</span></div>
-      <p class="price-line"><span class="ph">[paket bundling dengan produk 1: nunggu keputusan]</span></p>
-      <a class="btn-primary hero-jump" href="#harga"><span class="ph">[link checkout produk 2 belum ada]</span></a>
+      <h2 id="harga">Semua yang kamu dapet</h2>
+      <p>8 modul, dengan nilai tiap modul:</p>
+      <div class="mods">
+        <article class="mod">
+          <img src="img/modul-1.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>I. Jadi Tempat Aman</h3><p class="val">Nilai Rp700.000</p><ul><li>Cara dengerin tanpa ngehakimi</li><li>Validasi yang bikin dia merasa aman</li><li>Ngadepin tekanan nafkah bareng</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-2.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>II. Isi Kepala Cowo</h3><p class="val">Nilai Rp700.000</p><ul><li>Struggle dan sisi gelap cowo</li><li>Yang dia omongin vs yang dia butuhin</li><li>Cara baca kebutuhan di balik sikapnya</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-3.webp" alt="" width="246" height="350" loading="lazy">
+          <div><span class="tag">GRATIS DI FULL PROGRAM</span><h3>III. Rahasia Seksualitas Cowo</h3><p class="val"><s>Rp1.000.000</s>Rp0</p><ul><li>Sopan vs sexy di mata cowo</li><li>Biar ga gampang bosen</li><li>Cara ngomonginnya tanpa nyenggol ego</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-4.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>IV. Komunikasi yang Bikin Betah</h3><p class="val">Nilai Rp700.000</p><ul><li>Formula komunikasi yang lebih sehat</li><li>Regulasi emosi dan waktu yang tepat</li><li>Yang nyelametin dan ngerusak pas berantem</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-5.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>V. Bangun Hubungan Langgeng</h3><p class="val">Nilai Rp600.000</p><ul><li>Rekonsiliasi dari akarnya</li><li>Small wins sehari-hari</li><li>Hal kecil yang konsisten</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-6.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>VI. Mitos Love Language</h3><p class="val">Nilai Rp400.000</p><ul><li>Mitos soal love language</li><li>Kenapa semua bentuk sayang dibutuhin</li><li>Cara nerapinnya sehari-hari</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-7.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>VII. "Red Flag" Cewe yang Sering Ga Disadari</h3><p class="val">Nilai Rp400.000</p><ul><li>Kebiasaan niat baik yang bikin dia mundur</li><li>Tanda dia mulai ngerasa ga dihargai</li><li>Cara gantinya</li></ul></div>
+        </article>
+        <article class="mod">
+          <img src="img/modul-8.webp" alt="" width="246" height="350" loading="lazy">
+          <div><h3>VIII. Cowo yang Ga Usah Diperjuangin</h3><p class="val">Nilai Rp500.000</p><ul><li>Tanda cowo yang ga usah diperjuangin</li><li>Beda bisa diperbaiki dan harus ditinggal</li><li>Jagain diri kamu sendiri</li></ul></div>
+        </article>
+      </div>
+      <div class="pricebox">
+        <p class="was-total">Total nilai <s>Rp5.000.000</s></p>
+        <p class="now">Rp397.000</p>
+        <p class="small">Sekali bayar, belum termasuk biaya transaksi.<br><strong>Semua modul rilis 31 Januari 2027.</strong><br>Akses kelas dikirim ke email setelah bayar.</p>
+      </div>
+      <a class="btn-primary hero-jump" href="https://nychothesis.orderhero.id/form/bikin-cowo-betah">Pre-order sekarang</a>
     </section>
-    <section class="panel stack block" aria-labelledby="h-lastcta" style="margin-bottom:22px;">
-      <h2 id="h-lastcta">Kamu punya dua pilihan sekarang.</h2>
-      <p>Terus ngasih banyak sambil nebak-nebak apa yang dia mau.</p>
-      <p>Atau mulai ngerti apa yang beneran dia butuhin, dan bikin dia betah dengan cara yang sehat.</p>
-      <a class="btn-primary hero-jump" href="#harga"><span class="ph">[link checkout produk 2 belum ada]</span></a>
+    <section class="panel stack block" aria-labelledby="h-last" style="margin-bottom:22px;">
+      <h2 id="h-last">Kamu punya dua pilihan sekarang.</h2>
+      <p>Terus nebak-nebak apa yang dia mau.</p>
+      <p>Atau mulai ngerti apa yang dia benar-benar butuh.</p>
+      <a class="btn-primary hero-jump" href="https://nychothesis.orderhero.id/form/bikin-cowo-betah">Pre-order sekarang</a>
     </section>
     <section class="panel stack block" aria-labelledby="h-faq" style="margin-bottom:22px;">
       <h2 id="h-faq">Pertanyaan yang sering muncul</h2>
       <p class="faq-q">Ini jamin dia ga bakal lirik cewe lain?</p>
-      <p class="faq-a">Ga ada yang bisa jamin perilaku orang lain, termasuk gw. Yang gw ajarin itu bagian yang bisa kamu kendaliin: cara bikin dia nyaman dan betah sama kamu. <span class="ph">[draft, nunggu Nicho]</span></p>
+      <p class="faq-a">Ga ada yang bisa jamin pilihan orang lain, termasuk gw. Yang bisa kamu bangun: diri kamu dan cara kalian berhubungan.</p>
+      <p class="faq-q">Modulnya udah jadi?</p>
+      <p class="faq-a">Belum. Ini pre-order, semua modul rilis 31 Januari 2027.</p>
       <p class="faq-q">Perlu udah pacaran dulu?</p>
-      <p class="faq-a">Ga perlu. Ini berlaku dari masa PDKT sampai jadian, selama kamu lagi deket sama cowo yang kamu suka. <span class="ph">[draft, nunggu Nicho]</span></p>
+      <p class="faq-a">Ga perlu. Bisa dipakai dari fase PDKT.</p>
       <p class="faq-q">Ini manipulasi?</p>
-      <p class="faq-a">Bukan. Yang diajarin itu empati yang beneran, bukan trik atau tarik-ulur.</p>
-      <p class="faq-q">Beda dari Hindari Cowo Toxic apa?</p>
-      <p class="faq-a">Itu soal milih dan ngenalin cowo yang salah. Ini soal bikin cowo yang kamu pilih betah sama kamu. Bisa dibeli satuan atau bareng. <span class="ph">[bundling: nunggu keputusan]</span></p>
-      <p class="faq-q">Kalo pre-order-nya batal gimana?</p>
-      <p class="faq-a">Uang kamu balik 100%. <span class="ph">[syarat produk 2 belum ada]</span></p>
+      <p class="faq-a">Bukan. Yang dibahas itu cara ngerti dan komunikasi, bukan trik atau tarik ulur.</p>
+      <p class="faq-q">Kalau dia selingkuh atau kasar, ini salah gw?</p>
+      <p class="faq-a">Bukan. Itu pilihan dia. Program ini bukan ajakan buat nerima disakiti.</p>
+      <p class="faq-q">Kalau pre-order-nya batal gimana?</p>
+      <p class="faq-a">Uang kamu balik 100%.</p>
+      <p class="faq-q">Ada kendala bayar?</p>
+      <p class="faq-a"><a href="https://wa.me/6285121328200">Chat WA +62 851-2132-8200</a></p>
     </section>
   </main>
 </body>
