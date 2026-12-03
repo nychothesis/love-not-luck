@@ -66,7 +66,10 @@
     .stat { padding: 12px; border: 1px solid rgba(224,200,143,.28); border-radius: 10px; text-align: center; font-size: .82rem; line-height: 1.4; }
     .stat b { display: block; font-size: 1.35rem; font-weight: 900; color: var(--gold-soft); }
     .pricebox { margin: 14px 0 4px; padding: 18px 14px; border: 1px solid var(--gold-soft); border-radius: 14px; text-align: center; }
-    .pricebox .was-total { margin: 0; font-size: .95rem; opacity: .8; }
+    .pricebox .was-label, .pricebox .now-label { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--text); }
+    .pricebox .was-total { margin: 2px 0 18px; font-size: clamp(2.1rem, 11vw, 3rem); line-height: 1.15; font-weight: 900; letter-spacing: -.035em; color: #fff3ea; }
+    .pricebox .was-total s { text-decoration: none; position: relative; display: inline-block; }
+    .pricebox .was-total s::after { content: ""; position: absolute; left: -4%; right: -4%; top: 52%; height: 6px; border-radius: 4px; background: #ff4d52; box-shadow: 0 0 14px rgba(255,77,82,.55); transform: rotate(-7deg); }
     .pricebox .now { margin: 4px 0; font-size: 2.3rem; font-weight: 900; letter-spacing: -.03em; color: var(--gold-soft); }
     .pricebox .small { margin: 0; font-size: .84rem; line-height: 1.5; opacity: .85; }
     .topbar { position: relative; z-index: 2; text-align: center; line-height: 1.5; }
@@ -84,6 +87,8 @@
     .yes-list li { position: relative; padding: 13px 14px 13px 50px; border: 1px solid rgba(64,190,110,.4); border-radius: 10px; background: linear-gradient(90deg, rgba(64,190,110,.16), rgba(64,190,110,.04)); font-weight: 600; line-height: 1.45; }
     .yes-list li::before { content: "\2713"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: rgba(64,190,110,.26); color: #8be3a8; font-size: .8rem; font-weight: 900; }
     .quote { margin: 12px 0; padding: 14px 16px; border-left: 3px solid #e5484d; border-radius: 0 12px 12px 0; background: rgba(229,72,77,.1); line-height: 1.55; font-weight: 600; }
+    .wa-btn { display: block; margin-top: 8px; padding: 13px 14px; border-radius: 10px; background: #1f8f4e; color: #fff; text-align: center; font-weight: 800; text-decoration: none; }
+    .wa-btn:visited { color: #fff; }
     .skip-link { display: block; margin: 12px 0 0; text-align: center; font-size: .9rem; opacity: .8; }
   </style>
 </head>
@@ -243,7 +248,9 @@
         </article>
       </div>
       <div class="pricebox">
-        <p class="was-total">Total nilai <s>Rp5.000.000</s></p>
+        <p class="was-label">Total nilai</p>
+        <p class="was-total"><s>Rp5.000.000</s></p>
+        <p class="now-label">Kamu cukup bayar</p>
         <p class="now">Rp397.000</p>
         <p class="small">Sekali bayar, belum termasuk biaya transaksi.<br><strong>Semua modul rilis 31 Januari 2027.</strong><br>Akses kelas dikirim ke email setelah bayar.</p>
       </div>
@@ -270,7 +277,7 @@
       <p class="faq-q">Kalau pre-order-nya batal gimana?</p>
       <p class="faq-a">Uang kamu balik 100%.</p>
       <p class="faq-q">Ada kendala bayar?</p>
-      <p class="faq-a"><a href="https://wa.me/6285121328200">Chat WA +62 851-2132-8200</a></p>
+      <a class="wa-btn" href="https://wa.me/6285121328200">Chat WA +62 851-2132-8200</a>
     </section>
   </main>
 </body>
