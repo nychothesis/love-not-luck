@@ -137,3 +137,16 @@ catat patch tertunda di handoff dan jangan klaim master sudah diperbarui.
 - **Form webinar berubah lagi (23 Nov 2026, Nicho):** pertanyaan "tipe cowo yang paling ditakutin" (checkbox maks 2) DIBUANG, diganti **status hubungan** (radio: Single, Lagi PDKT, Pacaran, Menikah; wajib) + checkbox **"Kabarin gw kalau nanti ada program buat cowo"** yang tampil buat semua gender (cewe bisa mau beliin buat cowonya; Nicho 23 Nov). Status ditambah **Bercerai** (5 opsi). Worker (version 4d137f51): bentuk baru `relationshipStatus` + `maleInterest` jadi tag `pertanyaan-status-hubungan`, `status-single|pdkt|pacaran|menikah`, `status-bercerai`, `minat-produk-cowo` (semua gender; bedain lewat field Gender). Field `MasalahDatingUtama` ga dikirim lagi dari webinar. Bentuk lama (`datingPain`/`datingPains`) tetap diterima Worker buat form cewe-mokondo. `signup.js` `?v=20261123c`. Pain list di LP tetap 6 pasangan (copy), tapi tidak lagi jadi pertanyaan form.
 
 - Grup WA webinar harus bisa diakses semua pendaftar, beli OTO atau skip (Nicho, 2026-11-23). Jalur skip ke `webinar/thanks.html` ada link grup. Jalur beli mendarat di halaman OrderHero, redirect pasca-beli diatur di dashboard OrderHero (tidak keliatan dari repo): cek/atur ke sana, dan taruh link grup di email konfirmasi EmailOctopus.
+
+## Batch 3 (26 Nov 2026 malam)
+- Webinar batch 3 = Kamis 3 Des 2026 19.00 WIB. Live: LP + thanks page, grup WA `DMOhVPW8L405Df8iOPtCrz`, `og-webinar-v5.jpg`, `WEBINAR_BATCH=webinar-b3` (Worker f300d58a).
+- Nama materi di OTO dan pre-order ganti jadi 4 topik + Workbooks. Kupon webinar bertingkat: LNL30 (10 slot), LNL20 (10 slot), lalu LNLWEBINAR; LNL25 nonaktif.
+- Master Notion belum disinkron.
+
+## Offer Rahasia Cowo / LP `bikin-cowo-betah/` (7 Des 2026)
+- Nama produk cewe = **Rahasia Cowo** (bukan Love, Not Luck lagi; Nicho 7 Des), produk cowo tetap Paradoxical Man. Webinar batch 3 = **Kamis 17 Des 2026, 19.00 WIB** (batch 3 lama 3 Des ga jalan). Worker `WEBINAR_BATCH=webinar-b3`, `WEBINAR_TOPIC=topik-cowo-betah`.
+- LP offer `bikin-cowo-betah/` (GA4 terpasang) ikut struktur LP VCI. **Struktur 13 bagian VCI cuma buat LP jualan, bukan LP daftar webinar gratis** (Nicho marah pas LP webinar dirombak pakai struktur ini; LP daftar webinar tetap simpel).
+- Urutan LP: banner → hero → pain points (ikon 💔) → status quo (✕, 5 bullet) → the real problem (6 kartu, nyakup semua modul) → siapa gw + logo NychoLens (`img/nycholens.webp`, asli GPT di `design-assets/`) → Kenalin (blok reveal) → dream outcome (✓) → buat siapa / jangan beli → 8 modul + value stack + harga + garansi → FAQ → closing. Arti ikon: 💔 rasa sakit, ✕ cara yang salah, ✓ hasil.
+- Checkout OrderHero kelas `CLS-268UFPG7` "Rahasia Cowo (Pre-order)" Rp397rb, form `bikin-cowo-betah`, kupon BETAH30/20/10 s.d. 20 Des. Gambar produk (`img/modul-*.webp`, `program.webp`) dirender dari `../lnl-webinar-deck/mockup3.py` (`BRAND`), pakai `?v=2` buat cache-bust.
+- **LP ini dan PPT webinar harus sinkron.** Tiap copy LP berubah, cek PPT; yang belum ikut dicatat di `../lnl-webinar-deck/ppt-sync.md`.
+- LP daftar webinar (`webinar/`) dan thanks page masih topik lama (red flag, 3 Des) dan link grup WA lama; nunggu link grup baru dari Nicho.
