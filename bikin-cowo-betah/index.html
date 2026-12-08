@@ -51,7 +51,7 @@
     .dulu b { color: var(--gold-soft); }
     .price-line { margin: 6px 0; line-height: 1.55; }
     .tier { margin: 8px 0; padding: 12px 14px; border: 1px solid rgba(224,200,143,.4); border-radius: 10px; font-weight: 700; }
-    .faq-q { margin: 16px 0 4px; font-weight: 800; }
+    .faq-q { margin: 20px 0 6px; font-size: 1.1rem; font-weight: 800; line-height: 1.35; color: var(--gold-soft); }
     .faq-a { margin: 0; line-height: 1.6; }
     .prog-img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 14px; }
     .tag { display: inline-block; margin: 0 0 6px; padding: 2px 8px; border-radius: 4px; background: var(--gold-soft); color: #240a0c; font-size: .7rem; font-weight: 800; letter-spacing: .08em; }
@@ -82,6 +82,7 @@
     .quote { margin: 12px 0; padding: 14px 16px; border-left: 3px solid #e5484d; border-radius: 0 12px 12px 0; background: rgba(229,72,77,.1); line-height: 1.55; font-weight: 600; }
     .wa-btn { display: block; margin-top: 8px; padding: 13px 14px; border-radius: 10px; background: #1f8f4e; color: #fff; text-align: center; font-weight: 800; text-decoration: none; }
     .wa-btn:visited { color: #fff; }
+    .ig-btn { background: linear-gradient(90deg, #833ab4, #c13584 55%, #e1306c); }
     @font-face { font-family: "DM Serif Display"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/dmserif-italic.woff2) format("woff2"); }
     .lnl-poster .webinar-presenter { flex-direction: row-reverse; align-items: flex-end; margin: calc(-48px - clamp(52px, 15vw, 82px)) 0 8px; padding-inline: 0; }
     .lnl-poster .webinar-presenter-profile { justify-items: center; text-align: center; }
@@ -132,6 +133,14 @@
     .mod .free-val s { opacity: 1; margin: 0; position: relative; text-decoration: none; font-size: 1.15rem; font-weight: 900; color: #fff3ea; }
     .mod .free-val s::after { content: ""; position: absolute; left: -4%; right: -4%; top: 52%; height: 4px; border-radius: 3px; background: #ff4d52; box-shadow: 0 0 10px rgba(255,77,82,.55); transform: rotate(-7deg); }
     .mod .free-val b { font-size: 1.35rem; font-weight: 900; color: var(--gold-soft); }
+    /* Hierarki (review Rama 8 Des): judul section jauh lebih gede dari isi, ada garis emas biar keliatan pas scroll. */
+    .panel.block > h2:not(.reveal), .webinar-intro .intro-hook { position: relative; margin: 0 0 14px; padding-top: 16px; font-size: clamp(1.6rem, 7.4vw, 2rem); font-weight: 900; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; color: var(--text); }
+    .panel.block > h2:not(.reveal)::before, .webinar-intro .intro-hook::before { content: ""; position: absolute; left: 0; top: 0; width: 48px; height: 3px; border-radius: 2px; background: var(--gold-soft); }
+    .panel.block > h2:not(.reveal) + p { font-size: 1.05rem; }
+    .block h3 { margin: 22px 0 8px; font-size: 1.22rem; letter-spacing: -.015em; }
+    .big { font-size: 1.35rem; line-height: 1.25; }
+    #h-reframe ~ .lens-cards br { display: none; }
+    #h-reframe ~ .lens-cards strong { font-size: 1.06rem; line-height: 1.3; }
     .lnl-poster #hero-title { position: relative; margin-top: 4px; padding-top: 16px; }
     .lnl-poster #hero-title::before { content: ""; position: absolute; left: 0; top: 0; width: 64px; height: 2px; border-radius: 2px; background: var(--gold-soft); }
   </style>
@@ -341,7 +350,7 @@
       <p class="faq-q">"Kalau dia selingkuh atau kasar, ini salah aku?"</p>
       <p class="faq-a">Bukan. Itu pilihan dia. Ini bukan ajakan buat nerima disakiti.</p>
       <p class="faq-q">Ada kendala bayar?</p>
-      <a class="wa-btn" href="https://wa.me/6285121328200">Chat WA +62 851-2132-8200</a>
+      <a class="wa-btn ig-btn" href="https://ig.me/m/nichokp" target="_blank" rel="noopener">DM Instagram @nichokp</a>
     </section>
     <section class="panel stack block" aria-labelledby="h-last" style="margin-bottom:22px;">
       <p class="big center">Masih mikir:</p>
