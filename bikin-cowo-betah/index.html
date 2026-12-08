@@ -26,7 +26,7 @@
     .lnl-poster .lockup-tail { display: block; margin-top: 12px; font-size: .52em; font-weight: 600; line-height: 1.3; letter-spacing: -.01em; color: #d8c3b6; }
     .lnl-poster .lockup-long { font-size: clamp(1.75rem, 8vw, 2.35rem); line-height: 1.12; letter-spacing: -.035em; }
     .lnl-poster .lockup-long .lockup-tail { margin-top: 14px; font-size: clamp(15px, 4.27vw, 17px); line-height: 1.55; font-weight: 500; font-style: normal; letter-spacing: 0; }
-    .lnl-poster .lockup-long .lockup-tail .hl { display: inline-block; white-space: nowrap; background: var(--wine-text); color: #240a0c; font-weight: 700; padding: 2px 8px; margin: 6px 0 0; border-radius: 4px; }
+    .lnl-poster .lockup-long .lockup-tail .hl { display: inline; white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; line-height: 1.9; background: var(--wine-text); color: #240a0c; font-weight: 700; padding: 2px 8px; margin: 6px 0 0; border-radius: 4px; }
     @media (max-width: 600px) {
       .hero-top { margin: -22px -22px 16px; }
       .hero-photo { height: clamp(270px, 80vw, 420px); }
@@ -82,7 +82,6 @@
     .quote { margin: 12px 0; padding: 14px 16px; border-left: 3px solid #e5484d; border-radius: 0 12px 12px 0; background: rgba(229,72,77,.1); line-height: 1.55; font-weight: 600; }
     .wa-btn { display: block; margin-top: 8px; padding: 13px 14px; border-radius: 10px; background: #1f8f4e; color: #fff; text-align: center; font-weight: 800; text-decoration: none; }
     .wa-btn:visited { color: #fff; }
-    .ig-btn { background: linear-gradient(90deg, #833ab4, #c13584 55%, #e1306c); }
     @font-face { font-family: "DM Serif Display"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/dmserif-italic.woff2) format("woff2"); }
     .lnl-poster .webinar-presenter { flex-direction: row-reverse; align-items: flex-end; margin: calc(-48px - clamp(52px, 15vw, 82px)) 0 8px; padding-inline: 0; }
     .lnl-poster .webinar-presenter-profile { justify-items: center; text-align: center; }
@@ -134,13 +133,20 @@
     .mod .free-val s::after { content: ""; position: absolute; left: -4%; right: -4%; top: 52%; height: 4px; border-radius: 3px; background: #ff4d52; box-shadow: 0 0 10px rgba(255,77,82,.55); transform: rotate(-7deg); }
     .mod .free-val b { font-size: 1.35rem; font-weight: 900; color: var(--gold-soft); }
     /* Hierarki (review Rama 8 Des): judul section jauh lebih gede dari isi, ada garis emas biar keliatan pas scroll. */
-    .panel.block > h2:not(.reveal), .webinar-intro .intro-hook { position: relative; margin: 0 0 14px; padding-top: 16px; font-size: clamp(1.6rem, 7.4vw, 2rem); font-weight: 900; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; color: var(--text); }
+    .panel.block > h2:not(.reveal), .webinar-intro .intro-hook { position: relative; margin: 0 0 14px; padding-top: 16px; font-size: clamp(1.3rem, 5.8vw, 1.55rem); font-weight: 900; line-height: 1.2; letter-spacing: -.02em; text-wrap: balance; color: var(--text); }
     .panel.block > h2:not(.reveal)::before, .webinar-intro .intro-hook::before { content: ""; position: absolute; left: 0; top: 0; width: 48px; height: 3px; border-radius: 2px; background: var(--gold-soft); }
     .panel.block > h2:not(.reveal) + p { font-size: 1.05rem; }
     .block h3 { margin: 22px 0 8px; font-size: 1.22rem; letter-spacing: -.015em; }
     .big { font-size: 1.35rem; line-height: 1.25; }
     #h-reframe ~ .lens-cards br { display: none; }
     #h-reframe ~ .lens-cards strong { font-size: 1.06rem; line-height: 1.3; }
+    /* Judul per poin ala carousel (Nicho 8 Des): baca judulnya aja udah ngerti, detail kecil di bawah. */
+    li .t, .guarantee .t { display: block; font-size: 1.12rem; font-weight: 800; line-height: 1.3; letter-spacing: -.01em; color: var(--text); }
+    li .d { display: block; margin-top: 3px; font-size: .9rem; font-weight: 400; line-height: 1.45; opacity: .82; }
+    .guarantee .t { margin-bottom: 3px; color: var(--gold-soft); }
+    .guarantee h3 { font-size: 1.35rem; color: var(--text); }
+    #h-reframe ~ .lens-cards strong { font-size: 1.12rem; }
+    #h-reframe ~ .lens-cards p { font-size: .9rem; }
     .lnl-poster #hero-title { position: relative; margin-top: 4px; padding-top: 16px; }
     .lnl-poster #hero-title::before { content: ""; position: absolute; left: 0; top: 0; width: 64px; height: 2px; border-radius: 2px; background: var(--gold-soft); }
   </style>
@@ -178,7 +184,7 @@
         </div>
         <span class="badge">Rahasia Cowo</span>
       </div>
-      <h1 id="hero-title"><span class="lockup-sub lockup-long">Cara Bikin <span class="hl">Cowo Betah Banget</span>, Sampai Dia Males Lirik Cewe Lain <span class="lockup-tail">Tanpa tarik ulur, tanpa kehilangan diri sendiri, dengan ngerti <span class="hl">apa yang dia benar-benar butuh</span></span></span></h1>
+      <h1 id="hero-title"><span class="lockup-sub lockup-long">Cara Bikin <span class="hl">Cowo Betah Banget</span>, Sampai Dia Males Lirik Cewe Lain dalam 30 Hari <span class="lockup-tail">Tanpa tarik ulur, tanpa kehilangan diri sendiri, <span class="hl">dengan ngerti apa yang dia benar-benar butuh</span></span></span></h1>
     </section>
 
     <a class="btn-primary hero-jump" href="#harga">Amankan harga pre-order</a>
@@ -196,11 +202,11 @@
     <section class="panel stack block" aria-labelledby="h-quo" style="margin-bottom:22px;">
       <h2 id="h-quo">Kebanyakan konten dating <span class="em">di luar sana:</span></h2>
       <ul class="pain-list">
-        <li>Sibuk nyari siapa yang salah: kamu yang kurang usaha, atau dia yang toxic. <span class="em">Selalu satu pihak.</span></li>
-        <li>Konten "feminine energy" yang ngajarin jadi cewe <span class="em">"mahal dan berkelas"</span> atau tarik ulur biar dikejar, padahal <span class="em">seringkali bias.</span></li>
-        <li>Atau kebalikannya: nyuruh kamu <span class="em">ngalah dan nurut terus</span> biar dipertahanin.</li>
-        <li>Bikin pasrah: <span class="em">"Semua cowo emang gitu dari sananya!"</span></li>
-        <li>"Belajar relasi sehat" dari orang tukang menjilat ego kamu: <span class="em">ego kenyang, tapi hubungan makin jauh.</span></li>
+        <li><b class="t">Sibuk nyari siapa yang salah</b><span class="d">Kamu yang kurang usaha, atau dia yang toxic. Selalu satu pihak.</span></li>
+        <li><b class="t">"Feminine energy" yang bias</b><span class="d">Ngajarin jadi cewe "mahal dan berkelas", atau tarik ulur biar dikejar.</span></li>
+        <li><b class="t">Nyuruh kamu ngalah terus</b><span class="d">Nurut terus biar dipertahanin.</span></li>
+        <li><b class="t">Bikin kamu pasrah</b><span class="d">"Semua cowo emang gitu dari sananya!"</span></li>
+        <li><b class="t">Cuma ngejilat ego kamu</b><span class="d">"Belajar relasi sehat" dari orang yang bikin ego kenyang, tapi hubungan makin jauh.</span></li>
       </ul>
       <p class="big">Bikin cowo betah itu <span class="em">bisa dipelajarin.</span></p>
       <p>Kamu paham dia dari dalam, jadi ngerti cara bikin dia betah banget, <strong class="em">tanpa jadi orang lain.</strong></p>
@@ -244,30 +250,30 @@
     <section class="panel stack block" aria-labelledby="h-dream" style="margin-bottom:22px;">
       <h2 id="h-dream">Bayangin kamu beberapa bulan dari sekarang:</h2>
       <ul class="yes-list">
-        <li>Dia pulang capek, dan <span class="em">kamu orang pertama</span> yang dia ceritain.</li>
-        <li>Pas dia bilang "gapapa", kamu <span class="em">udah tau harus ngapain.</span></li>
-        <li>Udah lama bareng, dia <span class="em">masih penasaran dan nyaman</span> sama kamu.</li>
-        <li>Dia <span class="em">betah banget</span> sama kamu, sampai males lirik cewe lain.</li>
-        <li>Beda pendapat ga lagi jadi perang dingin atau perang panas, bahkan bisa bikin relasi kalian <span class="em">makin kuat dan intim.</span></li>
-        <li>Perhatian dan effort sayang kamu akhirnya bisa <span class="em">nyampe ke dia tanpa disalahpahami.</span></li>
-        <li>Dan kalau ternyata dia emang "ga worth it" buat kamu, kamu <span class="em">tau kapan harus pergi,</span> tanpa nyalahin diri sendiri.</li>
+        <li><b class="t">Kamu orang pertama yang dia cari</b><span class="d">Dia pulang capek, dan kamu yang pertama dia ceritain.</span></li>
+        <li><b class="t">Kamu ngerti arti <span style="white-space:nowrap">"gapapa"-nya</span></b><span class="d">Pas dia bilang "gapapa", kamu udah tau harus ngapain.</span></li>
+        <li><b class="t">Dia tetap penasaran sama kamu</b><span class="d">Udah lama bareng, dia masih penasaran dan nyaman.</span></li>
+        <li><b class="t">Dia males lirik cewe lain</b><span class="d">Karena dia udah betah banget sama kamu.</span></li>
+        <li><b class="t">Berantem malah bikin makin deket</b><span class="d">Beda pendapat ga lagi jadi perang dingin atau perang panas. Relasi kalian malah makin kuat dan intim.</span></li>
+        <li><b class="t">Sayang kamu akhirnya nyampe</b><span class="d">Perhatian dan effort kamu ga disalahpahami lagi.</span></li>
+        <li><b class="t">Kamu tau kapan harus pergi</b><span class="d">Kalau ternyata dia emang "ga worth it", kamu pergi tanpa nyalahin diri sendiri.</span></li>
       </ul>
       <p class="big center">Semua karena kalian akhirnya <span class="em">saling ngerti.</span></p>
     </section>
     <section class="panel stack block" aria-labelledby="h-untuk" style="margin-bottom:22px;">
       <h2 id="h-untuk">Yang gw share ini buat:</h2>
       <ul class="yes-list">
-        <li>Cewe yang lagi PDKT atau pacaran, dan pengen cowonya betah</li>
-        <li>Cewe yang lagi deket sama cowo yang belum mau commit, karena dia masih punya banyak pilihan</li>
-        <li>Cewe yang cowonya mulai dingin</li>
-        <li>Cewe yang hubungannya sering berantem, baik marah-marahan atau diem-dieman</li>
-        <li>Cewe yang udah pacaran lama dan berasa jenuh</li>
-        <li>Cewe yang pengen ngerti cowo, tanpa jadi orang lain</li>
+        <li><b class="t">Lagi PDKT atau pacaran</b><span class="d">Dan pengen cowonya betah.</span></li>
+        <li><b class="t">Dia belum mau commit</b><span class="d">Karena dia masih punya banyak pilihan.</span></li>
+        <li><b class="t">Cowonya mulai dingin</b></li>
+        <li><b class="t">Sering berantem</b><span class="d">Baik marah-marahan atau diem-dieman.</span></li>
+        <li><b class="t">Pacaran lama, mulai jenuh</b></li>
+        <li><b class="t">Pengen ngerti cowo</b><span class="d">Tanpa jadi orang lain.</span></li>
       </ul>
       <h3>Mending jangan beli kalau:</h3>
       <ul class="pain-list">
-        <li>Kamu nyari trik manipulasi atau "pelet mistis" yang bikin semua cowo langsung nempel.</li>
-        <li>Kamu mau dia berubah, tapi kamu sendiri ga mau belajar.</li>
+        <li><b class="t">Kamu nyari trik manipulasi</b><span class="d">Atau "pelet mistis" yang bikin semua cowo langsung nempel.</span></li>
+        <li><b class="t">Kamu ga mau belajar</b><span class="d">Maunya dia yang berubah, tapi kamu sendiri ga mau.</span></li>
       </ul>
     </section>
     <section class="panel stack block" aria-labelledby="harga" style="margin-bottom:22px;">
@@ -332,10 +338,10 @@
       </div>
       <div class="guarantee">
         <h3>Garansi gw:</h3>
-        <p>Ini bukan pelet atau trik mistis buat ngiket cowo. Yang gw pakai: psikologi dan filosofi, dibedah dari sisi cowo.</p>
-        <p>Gw ga bisa 100% janji dia pasti berubah, karena itu tetap ada faktor dari dianya.</p>
-        <p>Yang gw janjiin: kamu ngerti apa yang sebenernya dia mau, dan kamu sendiri ikut bertumbuh. Hasilnya, kalian lebih saling ngerti dan <strong class="em">hubungan kalian semakin sehat.</strong></p>
-        <p>Kalau pre-order batal, <strong class="em">uang kamu balik 100%.</strong></p>
+        <p><b class="t">Bukan pelet</b>Ini bukan trik mistis buat ngiket cowo. Yang gw pakai: psikologi dan filosofi, dibedah dari sisi cowo.</p>
+        <p><b class="t">Ga ada janji 100% dia berubah</b>Karena itu tetap ada faktor dari dianya.</p>
+        <p><b class="t">Yang gw janjiin: kalian saling ngerti</b>Kamu ngerti apa yang sebenernya dia mau, dan kamu sendiri ikut bertumbuh. Hasilnya, <strong class="em">hubungan kalian semakin sehat.</strong></p>
+        <p><b class="t">Pre-order batal? Uang balik 100%</b></p>
       </div>
       <a class="btn-primary hero-jump" href="https://nychothesis.orderhero.id/form/bikin-cowo-betah">Pre-order sekarang</a>
     </section>
@@ -350,7 +356,7 @@
       <p class="faq-q">"Kalau dia selingkuh atau kasar, ini salah aku?"</p>
       <p class="faq-a">Bukan. Itu pilihan dia. Ini bukan ajakan buat nerima disakiti.</p>
       <p class="faq-q">Ada kendala bayar?</p>
-      <a class="wa-btn ig-btn" href="https://ig.me/m/nichokp" target="_blank" rel="noopener">DM Instagram @nichokp</a>
+      <a class="wa-btn" href="https://wa.me/6285121328200">Chat WA +62 851-2132-8200</a>
     </section>
     <section class="panel stack block" aria-labelledby="h-last" style="margin-bottom:22px;">
       <p class="big center">Masih mikir:</p>
