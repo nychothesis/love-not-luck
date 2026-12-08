@@ -143,10 +143,11 @@ catat patch tertunda di handoff dan jangan klaim master sudah diperbarui.
 - Nama materi di OTO dan pre-order ganti jadi 4 topik + Workbooks. Kupon webinar bertingkat: LNL30 (10 slot), LNL20 (10 slot), lalu LNLWEBINAR; LNL25 nonaktif.
 - Master Notion belum disinkron.
 
-## Offer Rahasia Cowo / LP `bikin-cowo-betah/` (7 Des 2026)
+## Offer Rahasia Cowo / LP `rahasia-cowo/bikin-cowo-betah/` (7 Des 2026)
 - Nama produk cewe = **Rahasia Cowo** (bukan Love, Not Luck lagi; Nicho 7 Des), produk cowo tetap Paradoxical Man. Webinar batch 3 = **Kamis 17 Des 2026, 19.00 WIB** (batch 3 lama 3 Des ga jalan). Worker `WEBINAR_BATCH=webinar-b3`, `WEBINAR_TOPIC=topik-cowo-betah`.
-- LP offer `bikin-cowo-betah/` (GA4 terpasang) ikut struktur LP VCI. **Struktur 13 bagian VCI cuma buat LP jualan, bukan LP daftar webinar gratis** (Nicho marah pas LP webinar dirombak pakai struktur ini; LP daftar webinar tetap simpel).
+- LP offer `rahasia-cowo/bikin-cowo-betah/` (pindah 8 Des; `bikin-cowo-betah/` dan `rahasia-cowo/` = redirect ke sini) (GA4 terpasang) ikut struktur LP VCI. **Struktur 13 bagian VCI cuma buat LP jualan, bukan LP daftar webinar gratis** (Nicho marah pas LP webinar dirombak pakai struktur ini; LP daftar webinar tetap simpel).
 - Urutan LP: banner → hero → pain points (ikon 💔) → status quo (✕, 5 bullet) → the real problem (6 kartu, nyakup semua modul) → siapa gw + logo NychoLens (`img/nycholens.webp`, asli GPT di `design-assets/`) → Kenalin (blok reveal) → dream outcome (✓) → buat siapa / jangan beli → 8 modul + value stack + harga + garansi → FAQ → closing. Arti ikon: 💔 rasa sakit, ✕ cara yang salah, ✓ hasil.
 - Checkout OrderHero kelas `CLS-268UFPG7` "Rahasia Cowo (Pre-order)" Rp397rb, form `bikin-cowo-betah`, kupon BETAH30/20/10 s.d. 20 Des. Gambar produk (`img/modul-*.webp`, `program.webp`) dirender dari `../lnl-webinar-deck/mockup3.py` (`BRAND`), pakai `?v=2` buat cache-bust.
 - **LP ini dan PPT webinar harus sinkron.** Tiap copy LP berubah, cek PPT; yang belum ikut dicatat di `../lnl-webinar-deck/ppt-sync.md`.
 - LP daftar webinar (`webinar/`) + thanks udah topik cowo betah, 17 Des (7 Des). Grup WA tetap `DMOhVPW8L405Df8iOPtCrz` (dipakai ulang, Nicho). Signup sekarang langsung ke `webinar/thanks.html`, bukan `one-time-offer/` (OTO masih produk lama "red flag").
+- Review Rama (Loom 8 Des): isi oke, yang kurang hierarki desain + gambar. Dikerjain: judul per poin ala carousel (judul tebal + detail kecil), ilustrasi garis emas `img/ilus-*.svg` (status quo, dream, buat siapa), headline "...dalam 30 Hari" + tail di-highlight penuh, logo Nychothesis atas dibuang (makan space HP). Rama nyaranin WA diganti IG; Nicho milih tetap WA (nomor bisnis).
