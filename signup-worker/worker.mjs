@@ -108,27 +108,40 @@ export default {
       UsernameInstagram: payload.instagram,
       ...(payload.datingPain ? { MasalahDatingUtama: payload.datingPain } : {})
     };
+    const save = (tags) => fetch(endpoint, {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${env.EMAILOCTOPUS_API_KEY}`
+      },
+      body: JSON.stringify({
+        email_address: payload.email,
+        fields,
+        ...(tags ? { tags: Object.fromEntries(tags.map((name) => [name, true])) } : {})
+      })
+    });
     try {
       // API v2 upsert menambah kontak baru atau memperbarui kontak lama.
       // Status langganan lama tidak diubah; kontak baru mengikuti setelan list.
-      const result = await fetch(endpoint, {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${env.EMAILOCTOPUS_API_KEY}`
-        },
-        body: JSON.stringify({
-        email_address: payload.email,
-        fields,
-        tags: Object.fromEntries(tagNames.map((name) => [name, true]))
-        })
-      });
+      const result = await save(tagNames);
       if (result.ok) return reply(200, { ok: true });
       // Field lain sudah divalidasi di atas, jadi 400/422 dari EmailOctopus
       // praktis berarti alamat email ditolak (mis. typo domain gmail.con).
       if (result.status === 400 || result.status === 422) return reply(422, { error: 'email' });
       const detail = (await result.text()).slice(0, 300);
       console.log('emailoctopus', result.status, detail);
+      // Paket gratis cuma muat 10 tag per list. Tag penuh ga boleh bikin pendaftar hilang:
+      // simpen kontaknya dulu tanpa tag, lalu pasang tag satu-satu (yang udah ada tetep nempel).
+      if (result.status === 403 && /tags per list/i.test(detail)) {
+        const bare = await save(null);
+        if (bare.ok) {
+          for (const name of tagNames) {
+            const tagged = await save([name]);
+            if (!tagged.ok) console.log('tag dilewati', name, tagged.status);
+          }
+          return reply(200, { ok: true });
+        }
+      }
       return reply(502, { error: 'provider', status: result.status });
     } catch (_) {
       return reply(502, { error: 'provider' });

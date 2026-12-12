@@ -206,3 +206,25 @@ test('webinar signup bentuk baru: status hubungan jadi tag, minat produk cowo be
     }
   } finally { globalThis.fetch = original; }
 });
+
+test('full tag limit still saves the contact and keeps existing tags', async () => {
+  const original = globalThis.fetch;
+  const calls = [];
+  globalThis.fetch = async (url, options) => {
+    const body = JSON.parse(options.body);
+    calls.push(body);
+    const names = Object.keys(body.tags || {});
+    if (names.length > 1 || names[0] === 'status-single') {
+      return new Response("You've reached the maximum of 10 tags per list", { status: 403 });
+    }
+    return new Response('{}', { status: 200 });
+  };
+  try {
+    const { datingPain, ...base } = valid;
+    const response = await worker.fetch(request({ ...base, lm: 'webinar', relationshipStatus: 'Single' }), env);
+    assert.equal(response.status, 200);
+    assert.equal(calls[1].tags, undefined);
+    assert.deepEqual(calls.slice(2).map((c) => Object.keys(c.tags)[0]),
+      ['lm-webinar', 'pertanyaan-status-hubungan', 'status-single']);
+  } finally { globalThis.fetch = original; }
+});
