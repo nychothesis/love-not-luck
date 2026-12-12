@@ -151,3 +151,6 @@ catat patch tertunda di handoff dan jangan klaim master sudah diperbarui.
 - **LP ini dan PPT webinar harus sinkron.** Tiap copy LP berubah, cek PPT; yang belum ikut dicatat di `../lnl-webinar-deck/ppt-sync.md`.
 - LP daftar webinar (`webinar/`) + thanks udah topik cowo betah, 17 Des (7 Des). Grup WA tetap `DMOhVPW8L405Df8iOPtCrz` (dipakai ulang, Nicho). Signup sekarang langsung ke `webinar/thanks.html`, bukan `one-time-offer/` (OTO masih produk lama "red flag").
 - Review Rama (Loom 8 Des): isi oke, yang kurang hierarki desain + gambar. Dikerjain: judul per poin ala carousel (judul tebal + detail kecil), ilustrasi garis emas `img/ilus-*.svg` (status quo, dream, buat siapa), headline "...dalam 30 Hari" + tail di-highlight penuh, logo Nychothesis atas dibuang (makan space HP). Rama nyaranin WA diganti IG; Nicho milih tetap WA (nomor bisnis).
+
+## Halaman jualan lama di-redirect (12 Des 2026)
+- `index.html`, `one-time-offer/`, `pre-order/`, `hindari-cowo-toxic/`, `cewe/` sekarang cuma redirect ke LP Rahasia Cowo (Nicho: semua jalur lama ke produk baru). Isi lama ada di git history. Bagian "Halaman" di atas soal file-file ini = arsip.
