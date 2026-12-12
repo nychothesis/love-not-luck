@@ -53,7 +53,7 @@
       }
       if (!response.ok) throw new Error('signup failed');
       if (window.gtag) gtag('event', 'generate_lead', { lead_magnet: 'webinar' });
-      window.location.assign('./thanks.html');
+      window.location.assign('https://nychothesis.com/rahasia-cowo/bikin-cowo-betah/?source=oto');
     } catch (_) {
       fail('Data belum tersimpan. Coba lagi sebentar lagi.');
     }

@@ -154,3 +154,6 @@ catat patch tertunda di handoff dan jangan klaim master sudah diperbarui.
 
 ## Halaman jualan lama di-redirect (12 Des 2026)
 - `index.html`, `one-time-offer/`, `pre-order/`, `hindari-cowo-toxic/`, `cewe/` sekarang cuma redirect ke LP Rahasia Cowo (Nicho: semua jalur lama ke produk baru). Isi lama ada di git history. Bagian "Halaman" di atas soal file-file ini = arsip.
+
+## OTO Rahasia Cowo (12 Des 2026)
+- Signup webinar -> `https://nychothesis.com/rahasia-cowo/bikin-cowo-betah/?source=oto` (LP yang sama, mode OTO lewat script di akhir file; repo homepage). Kupon `BETAHOTO` 30%, sampai 16 Des, tanpa kuota, lewat `?kupon=` di checkout. Link skip ke `webinar/thanks.html` (grup WA webinar). Menggantikan catatan "signup langsung ke thanks". Batch berikutnya: ganti tanggal + kode.
