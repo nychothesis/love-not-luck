@@ -127,7 +127,9 @@ export default {
       // Field lain sudah divalidasi di atas, jadi 400/422 dari EmailOctopus
       // praktis berarti alamat email ditolak (mis. typo domain gmail.con).
       if (result.status === 400 || result.status === 422) return reply(422, { error: 'email' });
-      return reply(502, { error: 'provider' });
+      const detail = (await result.text()).slice(0, 300);
+      console.log('emailoctopus', result.status, detail);
+      return reply(502, { error: 'provider', status: result.status });
     } catch (_) {
       return reply(502, { error: 'provider' });
     }
