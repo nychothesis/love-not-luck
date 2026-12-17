@@ -47,10 +47,21 @@
     /* Heading = lockup core offer (pre-order/labirin.css), tanpa nama LOVE, NOT LUCK. */
     .lnl-poster .lockup-sub { display: block; margin-top: 0; font-size: clamp(2.3rem, 11vw, 3.1rem); line-height: 1.04; font-weight: 900; letter-spacing: -.05em; }
     .lnl-poster .lockup-sub .hl { color: var(--wine-text); }
-    .lnl-poster .lockup-tail { display: block; margin-top: 12px; font-size: .52em; font-weight: 600; line-height: 1.3; letter-spacing: -.01em; color: #d8c3b6; }
     .lnl-poster .lockup-long { font-size: clamp(1.75rem, 8vw, 2.35rem); line-height: 1.12; letter-spacing: -.035em; }
-    .lnl-poster .lockup-long .lockup-tail { margin-top: 14px; font-size: .68em; line-height: 1.5; font-weight: 700; font-style: italic; }
-    .lnl-poster .lockup-long .lockup-tail .hl { background: var(--wine-text); color: #240a0c; padding: 2px 8px; margin: 0 .22em; border-radius: 4px; font-style: normal; }
+    .lnl-poster .hero-topics {
+      width: fit-content;
+      max-width: 100%;
+      margin: 16px auto 0;
+      padding: 2px 0 2px 14px;
+      border-inline-start: 2px solid var(--gold-soft);
+      display: grid;
+      gap: 6px;
+      list-style: none;
+      text-align: start;
+      font-size: clamp(.94rem, 3.6vw, 1.1rem);
+      line-height: 1.35;
+      color: #d8c3b6;
+    }
     @media (max-width: 600px) {
       .hero-top { margin: -22px -22px 16px; }
       .hero-photo { height: 410px; }
@@ -76,7 +87,6 @@
     .lnl-poster .hero-subheadline { margin: 14px 0 0; color: var(--gold-soft); font-size: clamp(1rem, 4vw, 1.25rem); font-weight: 800; line-height: 1.35; }
     .lnl-poster .hero-subdetail { margin: 14px 0 0; color: #d8c3b6; font-size: .95rem; line-height: 1.5; }
     .hero-photo .img { background-size: 100% auto !important; }
-    .lnl-poster .lockup-long .lockup-tail .hl { display: inline-block; white-space: nowrap; margin-top: 6px; }
     @media (max-width: 600px) { .hero-photo { height: clamp(270px, 80vw, 420px) !important; } }
       .list li .t, .pain-list li .t { display: block; font-size: 1.12rem; font-weight: 800; line-height: 1.3; letter-spacing: -.01em; color: var(--text); }
     .list li .d, .pain-list li .d { display: block; margin-top: 3px; font-size: .9rem; font-weight: 400; line-height: 1.45; opacity: .82; }
@@ -113,7 +123,12 @@
         </div>
         <span class="badge">WEBINAR GRATIS</span>
       </div>
-      <h1 id="hero-title"><span class="lockup-sub lockup-long">Cara Bikin <span class="hl">Cowo Nyaman</span>, Bukan Cuma Tertarik Sesaat <span class="lockup-tail" style="font-style:normal;font-weight:500;font-size:.56em;color:#d8c3b6">dengan ngerti cara dia mikir, keluh kesah yang ga pernah dia bilang, dan seni komunikasi yang bikin dia mau terbuka</span></span></h1>
+      <h1 id="hero-title"><span class="lockup-sub lockup-long">Cara Bikin <span class="hl">Cowo Nyaman</span>, Bukan Cuma Tertarik Sesaat</span></h1>
+      <ul class="hero-topics" role="list">
+        <li>Cara dia mikir</li>
+        <li>Keluh kesah yang ga pernah dia bilang</li>
+        <li>Seni komunikasi yang bikin dia mau terbuka</li>
+      </ul>
       <div class="when">
         <div><small>TANGGAL</small><b>Sabtu, 19 Des 2026</b></div>
         <div><small>JAM</small><b>11.00 WIB</b></div>
