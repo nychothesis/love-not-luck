@@ -49,18 +49,23 @@
     .lnl-poster .lockup-sub .hl { color: var(--wine-text); }
     .lnl-poster .lockup-long { font-size: clamp(1.75rem, 8vw, 2.35rem); line-height: 1.12; letter-spacing: -.035em; }
     .lnl-poster .hero-topics {
-      width: fit-content;
-      max-width: 100%;
+      width: min(100%, 25rem);
       margin: 16px auto 0;
-      padding: 2px 0 2px 14px;
-      border-inline-start: 2px solid var(--gold-soft);
+      padding: 0;
       display: grid;
       gap: 6px;
-      list-style: none;
       text-align: start;
       font-size: clamp(.94rem, 3.6vw, 1.1rem);
       line-height: 1.35;
       color: #d8c3b6;
+    }
+    .lnl-poster .hero-topics-lead { margin: 0; color: var(--text); font-weight: 700; }
+    .lnl-poster .hero-topics-list { margin: 0; padding: 0; list-style: none; }
+    .lnl-poster .hero-topics-list li { position: relative; padding: 7px 0 7px 15px; }
+    .lnl-poster .hero-topics-list li + li { border-top: 1px solid rgba(224,200,143,.25); }
+    .lnl-poster .hero-topics-list li::before {
+      content: ""; position: absolute; inset-inline-start: 0; top: calc(7px + .55em);
+      width: 5px; height: 5px; border-radius: 50%; background: var(--gold-soft);
     }
     @media (max-width: 600px) {
       .hero-top { margin: -22px -22px 16px; }
@@ -124,11 +129,14 @@
         <span class="badge">WEBINAR GRATIS</span>
       </div>
       <h1 id="hero-title"><span class="lockup-sub lockup-long">Cara Bikin <span class="hl">Cowo Nyaman</span>, Bukan Cuma Tertarik Sesaat</span></h1>
-      <ul class="hero-topics" role="list">
-        <li>Cara dia mikir</li>
-        <li>Keluh kesah yang ga pernah dia bilang</li>
-        <li>Seni komunikasi yang bikin dia mau terbuka</li>
-      </ul>
+      <div class="hero-topics">
+        <p class="hero-topics-lead">Dengan ngerti</p>
+        <ul class="hero-topics-list" role="list">
+          <li>Cara dia mikir</li>
+          <li>Keluh kesah yang ga pernah dia bilang</li>
+          <li>Seni komunikasi yang bikin dia mau terbuka</li>
+        </ul>
+      </div>
       <div class="when">
         <div><small>TANGGAL</small><b>Sabtu, 19 Des 2026</b></div>
         <div><small>JAM</small><b>11.00 WIB</b></div>
