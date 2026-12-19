@@ -57,3 +57,10 @@ plan berbayar atau melakukan pembayaran tanpa otorisasi transaksi.
 - Patch Notion tertunda: ganti label “Materi” jadi “Modul video” di kelima item daftar penawaran, untuk kedua versi halaman.
 
 - Koreksi patch Notion: di kedua halaman, tampilkan “Kelas video + workbook” sekali sebagai badge emas di atas daftar harga. Pakai judul topik saja di kelima baris, tanpa awalan “Modul video”.
+
+## 17 Des 2026 · Sinkron judul webinar 19 Des
+
+- LP daftar dan thanks page sudah di-deploy di commit `85e40a9`. Judul publik sudah terverifikasi.
+- Judul: “Cara Bikin Cowo Nyaman, Bukan Cuma Tertarik Sesaat”.
+- Subjudul: “dengan ngerti cara dia mikir, keluh kesah yang ga pernah dia bilang, dan seni komunikasi yang bikin dia mau terbuka”.
+- Master Notion “🤍 LP Love, Not Luck” masih perlu disinkronkan. Rujuk diff commit untuk metadata, hero, deskripsi agenda, dan label thanks page.
